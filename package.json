@@ -1,0 +1,10 @@
+{
+  "name": "moon-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "node tools/check-game.mjs",
+    "serve": "python -m http.server 4110 --bind 127.0.0.1"
+  }
+}
