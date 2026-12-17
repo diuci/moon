@@ -165,6 +165,9 @@ html.dark .dc-theme-btn .i-moon{display:block}
     border-bottom:1px solid var(--line);
     box-shadow:0 14px 30px -18px rgba(36,31,26,.4);
     padding:6px 12px calc(10px + env(safe-area-inset-top,0px));
+    max-height:calc(100vh - var(--dc-nav-h));
+    max-height:calc(100dvh - var(--dc-nav-h));
+    overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch;
   }
   .dc-menu[hidden]{display:none}
   .dc-menu-in{

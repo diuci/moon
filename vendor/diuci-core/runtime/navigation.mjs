@@ -87,15 +87,28 @@ export function mountMenu() {
   const onMenuClick = event => {
     if (event.target.closest?.('a')) close()
   }
+  // 页面滚动后顶栏会离开视口；此时固定定位的移动菜单若留在顶上会失去上下文，随手势收起。
+  const onScroll = () => {
+    if (!menu.hidden) close()
+  }
+  // 从窄屏切到桌面布局时，菜单按钮隐藏；同步收起面板，避免回到窄屏时自行展开。
+  const desktop = window.matchMedia?.('(min-width: 1081px)')
+  const onBreakpoint = event => {
+    if (event.matches && !menu.hidden) close()
+  }
   button.addEventListener('click', onButton)
   document.addEventListener('click', onDocument)
   document.addEventListener('keydown', onKey)
   menu.addEventListener('click', onMenuClick)
+  window.addEventListener('scroll', onScroll, { passive: true })
+  desktop?.addEventListener?.('change', onBreakpoint)
   return () => {
     button.removeEventListener('click', onButton)
     document.removeEventListener('click', onDocument)
     document.removeEventListener('keydown', onKey)
     menu.removeEventListener('click', onMenuClick)
+    window.removeEventListener('scroll', onScroll)
+    desktop?.removeEventListener?.('change', onBreakpoint)
   }
 }
 
