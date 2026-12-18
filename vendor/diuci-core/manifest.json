@@ -1,0 +1,29 @@
+{
+  "version": "1.9.0",
+  "files": [
+    "LICENSE",
+    "components/MobileTabBar.vue",
+    "components/SiteFooter.vue",
+    "components/SiteHeader.vue",
+    "components/index.d.mts",
+    "components/index.mjs",
+    "config/icons.d.mts",
+    "config/icons.mjs",
+    "config/sites.json",
+    "render/seo.mjs",
+    "render/static.mjs",
+    "runtime/navigation.d.mts",
+    "runtime/navigation.mjs",
+    "runtime/progress.d.mts",
+    "runtime/progress.mjs",
+    "runtime/reader.d.mts",
+    "runtime/reader.mjs",
+    "runtime/theme.d.mts",
+    "runtime/theme.mjs",
+    "styles/chrome.css",
+    "styles/reader.css",
+    "styles/tokens.css",
+    "styles/ui.css",
+    "version.json"
+  ]
+}

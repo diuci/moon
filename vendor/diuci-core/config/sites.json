@@ -1,0 +1,141 @@
+{
+  "version": 2,
+  "domain": ".diuci.com",
+  "legalUrl": "https://diuci.com/legal/",
+  "searchUrl": "https://diuci.com/search/",
+  "legalLabel": "版权与免责",
+  "brand": {
+    "name": "丢词夺理",
+    "tagline": "大语文学习乐园",
+    "slogan": "读诗词，写汉字，说好句，玩语文"
+  },
+  "footerText": "<a href=\"https://diuci.com/\">丢词夺理 diuci.com</a> · 大语文学习乐园",
+  "groups": [
+    {
+      "id": "xue",
+      "label": "学",
+      "name": "学语文",
+      "blurb": "读诗词",
+      "hub": "https://diuci.com/xue/",
+      "icon": "book",
+      "sites": ["k12"]
+    },
+    {
+      "id": "zan",
+      "label": "攒",
+      "name": "积累馆",
+      "blurb": "说好句",
+      "hub": "https://diuci.com/zan/",
+      "icon": "quote",
+      "sites": ["ciju"]
+    },
+    {
+      "id": "dong",
+      "label": "懂",
+      "name": "懂汉字",
+      "blurb": "写汉字",
+      "hub": "https://diuci.com/dong/",
+      "icon": "draw",
+      "sites": ["jiagu", "zimi", "handle"]
+    },
+    {
+      "id": "wan",
+      "label": "玩",
+      "name": "玩语文",
+      "blurb": "玩语文",
+      "hub": "https://diuci.com/wan/",
+      "icon": "game",
+      "sites": ["play", "lian"]
+    }
+  ],
+  "sites": [
+    {
+      "id": "home",
+      "href": "https://diuci.com/",
+      "label": "首页",
+      "shortLabel": "首页",
+      "seal": "词",
+      "brandName": "丢词夺理",
+      "brandSub": "大语文学习乐园",
+      "desc": "四个支柱 · 今日小纸条 · 全站地图",
+      "icon": "home"
+    },
+    {
+      "id": "k12",
+      "href": "https://k12.diuci.com/",
+      "label": "学语文",
+      "shortLabel": "学语文",
+      "seal": "诗",
+      "brandName": "学语文",
+      "brandSub": "读诗词",
+      "desc": "古诗文 800 篇 · 修辞 · 声律",
+      "icon": "book"
+    },
+    {
+      "id": "ciju",
+      "href": "https://ciju.diuci.com/",
+      "label": "积累馆",
+      "shortLabel": "积累馆",
+      "seal": "句",
+      "brandName": "积累馆",
+      "brandSub": "说好句",
+      "desc": "好词好句 · 歇后语 · 成语典故",
+      "icon": "quote"
+    },
+    {
+      "id": "jiagu",
+      "href": "https://jiagu.diuci.com/",
+      "label": "画甲骨",
+      "shortLabel": "画甲骨",
+      "seal": "甲",
+      "brandName": "画甲骨",
+      "brandSub": "写汉字",
+      "desc": "甲骨文描红 · 字源故事",
+      "icon": "draw"
+    },
+    {
+      "id": "lian",
+      "href": "https://lian.diuci.com/",
+      "label": "连词成句",
+      "shortLabel": "连词",
+      "seal": "连",
+      "brandName": "连词成句",
+      "brandSub": "玩语文",
+      "desc": "打乱的句子连成课文",
+      "icon": "link"
+    },
+    {
+      "id": "zimi",
+      "href": "https://zimi.diuci.com/",
+      "label": "猜字谜",
+      "shortLabel": "猜字谜",
+      "seal": "谜",
+      "brandName": "猜字谜",
+      "brandSub": "写汉字",
+      "desc": "字谜 · 灯谜 · 解字台",
+      "icon": "riddle"
+    },
+    {
+      "id": "handle",
+      "href": "https://handle.diuci.com/",
+      "label": "汉兜",
+      "shortLabel": "汉兜",
+      "seal": "兜",
+      "brandName": "汉兜",
+      "brandSub": "写汉字",
+      "desc": "四字词与诗句猜字",
+      "icon": "handle"
+    },
+    {
+      "id": "play",
+      "href": "https://play.diuci.com/",
+      "label": "游戏乐园",
+      "shortLabel": "游戏",
+      "seal": "游",
+      "brandName": "游戏乐园",
+      "brandSub": "玩语文",
+      "desc": "文字游戏合集 · 飞花令 · 成语接龙",
+      "icon": "game"
+    }
+  ]
+}

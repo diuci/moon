@@ -1,0 +1,31 @@
+{
+  "name": "@diuci/core",
+  "version": "1.9.0",
+  "files": {
+    "components/index.d.mts": "46db164a51028eafe1cbf16885c8007201b8fa15cb9901651abd0ee1fbc58327",
+    "components/index.mjs": "bb80224fc2cccaea3303d60c25147332ee12bf5dcd6be1558b25b40731377d70",
+    "components/MobileTabBar.vue": "63ee7b2cee2f7311b47f025687549fd5d218265a6e721af47c7f63891572465d",
+    "components/SiteFooter.vue": "4d168ac3e8d8d404061416d324534dacf94e45167fd60e925c0129b6d19aea71",
+    "components/SiteHeader.vue": "4517dce679396c65c9d32ef9597da28b3cf579a09779729ac8bd7917524f4643",
+    "config/icons.d.mts": "8aefa4ac4c4974c86f944940621e3d583558215d2fc3d96fc792c55e67928e31",
+    "config/icons.mjs": "c1915779d116d43dc772953ad3b0760335258405369bc93444bb85eff39b6dd8",
+    "config/sites.json": "44d7f65170363f5f727322953f7be3bdadd8ec34d44cbe20dbe04ac186399458",
+    "LICENSE": "42205d226778bc4736f5d629acd883db731766ec80eaf191b1ae1a64710b3ea3",
+    "manifest.json": "9f96297b9397b4e7b5fc439c7163a78b6cdcb165f3fa61ed0c22d88ba2b78576",
+    "render/seo.mjs": "b08c87b5aa83b661ca103d3de2639ff2868e7d2b8cb8d3674fc727041f837f6e",
+    "render/static.mjs": "b57e86ab2e139287925eb07d7addf658d5e84ed785d24487546ccfde64558f77",
+    "runtime/navigation.d.mts": "706269960ae579426ba26adaddf6da77599d55a862d5ebb9ddc6189dfb413d1d",
+    "runtime/navigation.mjs": "39d35825407e326da6b349768080941d71b6a0a8d52f5d5375cb881bc83c95b4",
+    "runtime/progress.d.mts": "ab46b8fb80d3ef9ccddad51f76e91c6b82979776a152d4d6ce3b9fc7022f4f56",
+    "runtime/progress.mjs": "79a093a2be500916b279a420d66a692d6212ea53a38bb4dc38c886eb2e768af2",
+    "runtime/reader.d.mts": "6abe155753b75eb7cdea054cd300a8fd0bcc1de705c23476343e821e48128ebb",
+    "runtime/reader.mjs": "834f98e5fd81556fb9d5cece2965d506367419ba984d81fd4a78e3ebbd8e034f",
+    "runtime/theme.d.mts": "870de215b6f19c09b5a7e340c8f99f03dfdc13217d8b9ed8d6e849a391852293",
+    "runtime/theme.mjs": "c4b40907e916f41eb90e061d2fb0fd55b6703f0a5f650f65ea70286807d8ff17",
+    "styles/chrome.css": "a5ab5a79dcf9440c4a0c5053e0ea42f2acbef69ea6e1983df99e579b595d77b0",
+    "styles/reader.css": "68c80e14764a231d704e95cc55e751ad3d395062dd52f5efd7a6d2865602469a",
+    "styles/tokens.css": "b549c2464134246f0b39dcdb804d657ecc3288f53dcd4c04930021fe85b6a8eb",
+    "styles/ui.css": "8989fd288cd8392ac823ba8a78ac529721db85255b766c212d6c33d9ed522969",
+    "version.json": "8619ff895418a8c659b78ffdc3f4e4c0bbd1f16a160f6d67ddf4e2640af9c4e6"
+  }
+}

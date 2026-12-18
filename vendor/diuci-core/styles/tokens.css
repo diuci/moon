@@ -1,0 +1,167 @@
+/* ---------------------------------------------------------------------------
+   丢词夺理全站共用的设计令牌（唯一事实源）
+   主站、学古诗、好词好句、画甲骨、连词、猜谜、汉兜。
+
+   各站消费 diuci-core 的同一版本；vendor 副本由 sync 工具生成并用 SHA-256 锁定。
+
+   规矩：
+   1) 本站 CSS 只许引用这些名字，不许再定义一遍同名令牌；
+   2) 本站要自己的名字就用 var() 指过来（如 --c-primary:var(--cinnabar)），
+      不许把这些色值抄成字面量——抄一份就等于埋下「改一处漏一处」；
+   3) 本站特有的令牌（VitePress 映射、游戏语义色）留在本站文件里，
+      但值必须是 var() 或本站独有的新值，不得与这里的值撞车。
+   --------------------------------------------------------------------------- */
+
+/* 宣纸：白天的颜色 */
+:root{
+  --paper:#f4ede0;
+  --paper-2:#eae0cd;
+  --ink:#241f1a;
+  --ink-soft:#5b5147;
+  --ink-faint:#6b6054;
+  --cinnabar:#b23a25;
+  --cinnabar-deep:#8d2c1d;
+  --celadon:#3f6e5e;
+  --indigo:#3c5a78;
+  --gold:#8c5e16;
+  --dc-focus:#b23a25;
+  --line:#d8cbb4;
+  --shadow:0 2px 0 rgba(36,31,26,.06), 0 10px 24px -14px rgba(36,31,26,.2);
+  --radius:16px;
+  --radius-sm:10px;
+  --radius-lg:22px;
+  --dc-container:1160px;
+  --dc-gutter:24px;
+  --dc-section-y:32px;
+  --dc-card-pad:20px;
+  --dc-card-radius:20px;
+  --dc-content-gap:16px;
+  --dc-control-h:44px;
+  --dc-control-radius:999px;
+  --dc-fs-control:15px;
+  --dc-tap-h:44px;
+  --dc-font-body:var(--round);
+  --dc-font-heading:var(--round);
+  --dc-fs-body:16px;
+  --dc-lh-body:1.75;
+  --dc-fs-small:14px;
+  --dc-fs-h1:clamp(30px,3.6vw,44px);
+  --dc-fs-h2:clamp(24px,2.6vw,32px);
+  --dc-fs-h3:20px;
+  --dc-fs-display:clamp(36px,5vw,60px);
+  --dc-title-size:var(--dc-fs-h1);
+  --serif:"Noto Serif SC","Source Han Serif SC","Songti SC","SimSun","STSong",serif;
+  --round:"ZCOOL KuaiLe","Noto Serif SC","PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
+  --brush:"ZCOOL XiaoWei","Noto Serif SC","Kaiti SC","STKaiti","KaiTi",serif;
+  /* 派生量：暗色主题只需覆写这些 */
+  --card-hi:#fdf8ec;
+  --card-lo:#f3e9d5;
+  --card-grad:linear-gradient(168deg,var(--card-hi),var(--card-lo));
+  --card-grad-2:linear-gradient(168deg,var(--surface-hi),#f2e8d4);
+  --surface:rgba(255,253,247,.62);
+  --surface-2:rgba(255,253,247,.55);
+  --surface-3:rgba(244,237,224,.66);
+  --surface-hi:#fdf9ef;
+  --nav-bg:rgba(244,237,224,.82);
+  --wash-1:rgba(192,138,46,.10);
+  --wash-2:rgba(200,68,46,.07);
+  --wash-3:rgba(60,90,120,.06);
+  --tag-bg:rgba(36,31,26,.07);
+  --grain-op:.5;
+  --on-accent:#fdf8ee;
+  --dc-dur-fast:140ms;
+  --dc-dur:240ms;
+  color-scheme:light;
+}
+
+/* 夜墨：宣纸翻到背面。双选择器是防首帧漏配：data-theme 由脚本写，
+   html.dark 给 UnoCSS / VitePress 的 dark: 变体用 */
+:root[data-theme="dark"],
+html.dark{
+  --paper:#17140f;
+  --paper-2:#241f18;
+  --ink:#f0e7d6;
+  --ink-soft:#c3b8a5;
+  --ink-faint:#948a79;
+  --cinnabar:#e2694c;
+  --cinnabar-deep:#f07f61;
+  --celadon:#7fae9c;
+  --indigo:#7d9dc0;
+  --gold:#d3a44a;
+  --line:#3b342a;
+  --shadow:0 2px 0 rgba(0,0,0,.2), 0 14px 36px -14px rgba(0,0,0,.6);
+  --card-hi:#2b2519;
+  --card-lo:#1d1811;
+  --card-grad:linear-gradient(168deg,var(--card-hi),var(--card-lo));
+  --card-grad-2:linear-gradient(168deg,var(--surface-hi),#1b1610);
+  --surface:rgba(52,45,35,.5);
+  --surface-2:rgba(48,42,33,.55);
+  --surface-3:rgba(38,33,26,.6);
+  --surface-hi:#28221a;
+  --nav-bg:rgba(23,20,15,.86);
+  --wash-1:rgba(211,164,74,.09);
+  --wash-2:rgba(226,105,76,.08);
+  --wash-3:rgba(125,157,192,.07);
+  --tag-bg:rgba(240,231,214,.09);
+  --grain-op:.24;
+  --on-accent:#1a1610;
+  --dc-focus:#f0a48f;
+  color-scheme:dark;
+}
+
+/* 顶栏明暗圆钮的统一尺寸：桌面 38px，窄屏 34px。 */
+:root{
+  --btn-round:38px;
+  --btn-round-sm:34px;
+}
+@media (max-width:1080px){
+  :root{--dc-gutter:20px}
+}
+@media (max-width:768px){
+  :root{
+    --btn-round:var(--btn-round-sm);
+    --dc-gutter:16px;
+    --dc-section-y:24px;
+    --dc-card-pad:16px;
+    --dc-content-gap:12px;
+    --dc-fs-h1:30px;
+    --dc-fs-h2:24px;
+    --dc-fs-h3:18px;
+    --dc-fs-display:36px;
+  }
+}
+
+/* 首帧防闪：脚本还没接管（data-theme 未写）时，系统暗色先铺暗色变量。
+   data-theme 一旦写入，本分支因特异性更低而失效。 */
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme]){
+    --paper:#17140f;
+    --paper-2:#241f18;
+    --ink:#f0e7d6;
+    --ink-soft:#c3b8a5;
+    --ink-faint:#948a79;
+    --cinnabar:#e2694c;
+    --cinnabar-deep:#f07f61;
+    --celadon:#7fae9c;
+    --indigo:#7d9dc0;
+    --gold:#d3a44a;
+    --line:#3b342a;
+    --shadow:0 2px 0 rgba(0,0,0,.2), 0 14px 36px -14px rgba(0,0,0,.6);
+    --card-hi:#2b2519;
+    --card-lo:#1d1811;
+    --card-grad:linear-gradient(168deg,var(--card-hi),var(--card-lo));
+    --card-grad-2:linear-gradient(168deg,var(--surface-hi),#1b1610);
+    --surface:rgba(52,45,35,.5);
+    --surface-2:rgba(48,42,33,.55);
+    --surface-3:rgba(38,33,26,.6);
+    --surface-hi:#28221a;
+    --nav-bg:rgba(23,20,15,.86);
+    --wash-1:rgba(211,164,74,.09);
+    --wash-2:rgba(226,105,76,.08);
+    --wash-3:rgba(125,157,192,.07);
+    --tag-bg:rgba(240,231,214,.09);
+    --grain-op:.24;
+    --on-accent:#1a1610;
+    color-scheme:dark;
+  }
+}
